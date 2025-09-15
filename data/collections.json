@@ -1,0 +1,21 @@
+[
+  {
+    "id": "buecherbingo-1",
+    "name": "Bücherbingo 1",
+    "language": "de",
+    "promptCount": 20,
+    "source": {
+      "name": "Lebenskompass Buch"
+    }
+  },
+  {
+    "id": "buecherbingo-2",
+    "name": "Bücherbingo 2",
+    "language": "de",
+    "promptCount": 20,
+    "source": {
+      "name": "Lebenskompass Website",
+      "url": "https://lebenskompass.eu/pages/buchjournal-goodies"
+    }
+  }
+]
