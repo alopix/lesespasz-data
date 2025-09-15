@@ -1,62 +1,82 @@
 [
   {
+    "id": "thema",
     "text": "Lies ein Buch zu einem Thema, mit dem du dich nicht auskennst."
   },
   {
+    "id": "lustig",
     "text": "Lies ein lustiges Buch."
   },
   {
+    "id": "preis",
     "text": "Lies ein Buch das einen Preis gewonnen hat (z.B. den Deutschen Buchpreis)."
   },
   {
+    "id": "verschenken",
     "text": "Verschenke ein Buch."
   },
   {
+    "id": "600-seiten",
     "text": "Lies in Buch mit über 600 Seiten."
   },
   {
+    "id": "herschieben",
     "text": "Lies ein Buch, das du schon lange vor dir herschiebst."
   },
   {
+    "id": "park",
     "text": "Lies in Buch im Park."
   },
   {
+    "id": "bücherei",
     "text": "Leihe dir ein Buch aus der Bücherei aus und lies es."
   },
   {
+    "id": "genre",
     "text": "Lies ein Genre, zu dem du normalerweise nicht greifen würdest."
   },
   {
+    "id": "20-jahre",
     "text": "Lies ein Buch, das älter als 20 Jahre ist."
   },
   {
+    "id": "film",
     "text": "Lies das Buch zu einem Film."
   },
   {
+    "id": "lieblingsbuch",
     "text": "Lies dein Lieblingsbuch noch einmal."
   },
   {
+    "id": "biografie",
     "text": "Lies eine Biografie."
   },
   {
+    "id": "planet",
     "text": "Lies ein Buch, dessen Handlung auf einem anderen Planeten spielt."
   },
   {
+    "id": "lieblingsfarbe",
     "text": "Lies ein Buch in deiner Lieblingsfarbe."
   },
   {
+    "id": "jahr",
     "text": "Lies ein Buch aus diesem Jahr."
   },
   {
+    "id": "empfohlen",
     "text": "Lies ein Buch, das dir empfohlen wurde."
   },
   {
+    "id": "klassiker",
     "text": "Lies einen Klassiker."
   },
   {
+    "id": "cover",
     "text": "Judge a book by its cover: Lies ein Buch mit einem schönen Cover."
   },
   {
+    "id": "zusammen",
     "text": "Lies zusammen mit einer anderen Person."
   }
 ]
