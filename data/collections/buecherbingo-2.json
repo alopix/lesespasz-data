@@ -1,62 +1,82 @@
 [
   {
+    "id": "wahrheit",
     "text": "Lies ein Buch, basierend auf einer wahren Geschichte."
   },
   {
+    "id": "hörbuch",
     "text": "Hör dir ein Hörbuch an."
   },
   {
+    "id": "100-jahre",
     "text": "Lies ein Buch, das älter als 100 Jahre alt ist."
   },
   {
+    "id": "sonnig",
     "text": "Such dir einen sonnigen Platz zum Lesen."
   },
   {
+    "id": "1-tag",
     "text": "Lies ein Buch in nur einem Tag zu Ende."
   },
   {
+    "id": "kontinent",
     "text": "Lies ein Buch, das in einem anderen Kontinent spielt."
   },
   {
+    "id": "selbsthilfe",
     "text": "Lies ein Selbsthilfebuch."
   },
   {
+    "id": "geburtsjahr",
     "text": "Lies ein Buch aus dem Jahr, an dem du geboren bist."
   },
   {
+    "id": "unterhaltung",
     "text": "Unterhalte dich mit jemandem über Bücher."
   },
   {
+    "id": "lesedate",
     "text": "Organisiere ein Lese-Date."
   },
   {
+    "id": "thema",
     "text": "Lies ein Buch über ein Thema, das dich interessiert."
   },
   {
+    "id": "vorlesen",
     "text": "Lies jemanden etwas vor."
   },
   {
+    "id": "morgens",
     "text": "Lies gleich morgens nach dem Aufstehen."
   },
   {
+    "id": "gedichtband",
     "text": "Lies ein Gedichtband."
   },
   {
+    "id": "freundschaft",
     "text": "Lies ein Buch über Freundschaft."
   },
   {
+    "id": "buchreihe",
     "text": "Lies eine gesamte Buchreihe."
   },
   {
+    "id": "angefangen",
     "text": "Lies ein Buch, das du angefangen, aber nie beendet hast."
   },
   {
+    "id": "romantisch",
     "text": "Lies ein romantisches Buch."
   },
   {
+    "id": "genre",
     "text": "Lies ein Genre außerhalb deiner Komfortzone."
   },
   {
+    "id": "bestseller",
     "text": "Lies einen Bestseller."
   }
 ]
